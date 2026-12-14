@@ -1,0 +1,24 @@
+:root {
+  color-scheme: light;
+  --page: #f8f9fc;
+  --surface: #fff;
+  --ink: #242536;
+  --muted: #696b7c;
+  --faint: #797c8d;
+  --line: #e5e6ee;
+  --accent: #6353b9;
+  --accent-hover: #4d409a;
+  --accent-soft: #efedf9;
+  --mint: #478773;
+  --radius: 12px;
+  --ease: cubic-bezier(.2, .7, .3, 1);
+  --feedback: 150ms;
+  --font: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font);
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--page);
+  line-height: 1.55;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}

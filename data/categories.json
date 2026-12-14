@@ -1,0 +1,9 @@
+[
+  { "id": "ai-agents", "name": "AI & Agents", "description": "AI assistants, agent skills, and autonomous workflows." },
+  { "id": "sales-marketing", "name": "Sales & Marketing", "description": "Lead generation, outreach, and go-to-market tools." },
+  { "id": "trading-finance", "name": "Trading & Finance", "description": "Market analysis, financial data, and trading workflows." },
+  { "id": "developer-tools", "name": "Developer Tools", "description": "APIs, browser automation, and developer productivity." },
+  { "id": "creative-tools", "name": "Creative Tools", "description": "Video, image generation, 3D websites, and interface design." },
+  { "id": "communication", "name": "Communication", "description": "Live subtitles, translation, transcripts, and meeting notes." },
+  { "id": "learning", "name": "Learning & Practice", "description": "Programming fundamentals, algorithms, and problem solving." }
+]

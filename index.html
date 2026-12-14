@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f9fc">
+    <meta name="description" content="Find your next building block. Browse a curated collection of open-source repositories by niche, search, and topic.">
+    <title>My Dev Universe — Repository directory</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles/tokens.css">
+    <link rel="stylesheet" href="./styles/catalog.css">
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#directory">Skip to repositories</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="My Dev Universe home">
+        <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+        <span>my dev universe<span class="brand-period">.</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="nav-link is-current" href="#directory" aria-current="page">Explore</a>
+        <a class="nav-link" href="https://github.com/Tayyab-Raza/allrepolinks#readme">About</a>
+        <a class="contribute-link" href="https://github.com/Tayyab-Raza/allrepolinks/blob/main/CONTRIBUTING.md"><span data-icon="plus"></span>Suggest a repo</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow"><span class="status-dot"></span>A collection for curious builders</p>
+          <h1 id="page-title">Find your next<br><span>building block.</span></h1>
+          <p class="intro-description">Good tools are worth keeping. Discover open-source repos<br class="desktop-break"> to learn something new, solve a problem, or start building.</p>
+        </div>
+        <aside class="collection-note" aria-label="About this collection">
+          <div class="note-symbol" aria-hidden="true"><span data-icon="layers"></span></div>
+          <p>A little less searching.<br>A little more building.</p>
+          <div class="collection-stats">
+            <span><strong id="repo-count">—</strong> repositories</span>
+            <span><strong id="niche-count">—</strong> niches</span>
+          </div>
+          <a href="https://github.com/Tayyab-Raza">Curated by Tayyab-Raza<span data-icon="arrow-up-right"></span></a>
+        </aside>
+      </section>
+
+      <section id="directory" class="directory" aria-labelledby="directory-title">
+        <aside class="sidebar" aria-labelledby="category-title">
+          <h2 id="category-title">Browse by niche</h2>
+          <nav id="category-list" aria-label="Repository niches"></nav>
+          <div class="sidebar-note"><span data-icon="book-open"></span><p>Your next idea<br>might be in here.</p><a href="https://github.com/Tayyab-Raza/allrepolinks/blob/main/CONTRIBUTING.md">Help grow the collection<span data-icon="arrow-right"></span></a></div>
+        </aside>
+
+        <div class="catalog-content">
+          <div class="catalog-heading">
+            <div><p class="section-caption">The collection</p><h2 id="directory-title">All repositories</h2></div>
+            <span class="collection-label"><span class="status-dot"></span>Handpicked, open source</span>
+          </div>
+          <form id="search-form" class="search-box" role="search">
+            <label for="search" class="sr-only">Search repositories</label>
+            <span data-icon="search"></span>
+            <input id="search" name="q" type="search" placeholder="Search repos, tools, or ideas…" autocomplete="off" maxlength="500" aria-describedby="search-hint" disabled>
+            <kbd aria-hidden="true">/</kbd>
+          </form>
+          <p id="search-hint" class="search-hint">Try a name, a topic like “video”, or something you want to build.</p>
+
+          <div class="filter-bar">
+            <div class="filters">
+              <label class="mobile-category">Niche<select id="category-select" disabled><option value="all">All niches</option></select></label>
+              <label>Topic<select id="tag-select" disabled><option value="all">All topics</option></select></label>
+              <label>Sort by<select id="sort-select" disabled><option value="name">Name: A–Z</option><option value="newest">Recently added</option><option value="owner">Owner: A–Z</option></select></label>
+            </div>
+            <div class="view-switch" role="group" aria-label="Repository view">
+              <button id="grid-view" class="icon-button" type="button" aria-label="Grid view" aria-pressed="true" title="Grid view"><span data-icon="grid"></span></button>
+              <button id="list-view" class="icon-button" type="button" aria-label="List view" aria-pressed="false" title="Compact list view"><span data-icon="list"></span></button>
+            </div>
+          </div>
+
+          <div class="results-bar">
+            <p id="result-count" role="status" aria-live="polite" aria-atomic="true">Loading the collection…</p>
+            <button id="clear-filters" class="text-button" type="button" hidden>Clear filters<span data-icon="x"></span></button>
+          </div>
+          <div id="active-filters" class="active-filters" aria-label="Active filters" hidden></div>
+          <div id="repository-list" class="repository-grid" aria-label="Repositories" aria-busy="true"></div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            <span class="empty-icon" data-icon="search"></span>
+            <h3>No repos found. A fresh search?</h3>
+            <p>Try a broader keyword, choose another niche, or clear your filters.</p>
+            <button id="empty-reset" class="primary-button" type="button">Reset search and filters</button>
+          </div>
+          <div id="error-state" class="empty-state" role="alert" hidden>
+            <h3>The collection couldn’t load.</h3>
+            <p>Check your connection and try again, or <a href="https://github.com/Tayyab-Raza/allrepolinks#browse-by-niche">browse the README on GitHub</a>.</p>
+            <button id="retry-load" class="primary-button" type="button">Try again</button>
+          </div>
+
+          <nav id="pagination" class="pagination" aria-label="Repository pages" hidden></nav>
+          <noscript><p class="noscript-message">This catalog needs JavaScript to search and filter. You can also <a href="https://github.com/Tayyab-Raza/allrepolinks#browse-by-niche">browse the categorized README</a>.</p></noscript>
+        </div>
+      </section>
+
+      <section class="contribute-banner" aria-label="Contribute to the collection">
+        <div class="contribute-message"><span class="contribute-symbol" data-icon="git-branch"></span><div><h2>Found something worth sharing?</h2><p>The best collections grow one good repo at a time.</p></div></div>
+        <a class="outline-button" href="https://github.com/Tayyab-Raza/allrepolinks/blob/main/CONTRIBUTING.md">Suggest a repository<span data-icon="arrow-up-right"></span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer"><p>Keep learning. Keep building.</p><a href="https://github.com/Tayyab-Raza/allrepolinks"><span data-icon="github"></span>View collection on GitHub<span data-icon="arrow-up-right"></span></a><span>Made for the open-source curious.</span></footer>
+  </body>
+</html>

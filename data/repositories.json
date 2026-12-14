@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ethanplusai/harvey",
+    "name": "Harvey",
+    "description": "An AI sales agent for prospect research, personalized outreach, campaign management, and meeting booking.",
+    "categories": ["sales-marketing", "ai-agents"],
+    "tags": ["AI agents", "Sales automation", "Python"]
+  },
+  {
+    "id": "Jakeschincariol/day-trader-skill",
+    "name": "Day Trader Skill",
+    "description": "Claude skills for stock scanning, market news, risk management, and paper-trading workflows with human approval.",
+    "categories": ["trading-finance", "ai-agents"],
+    "tags": ["Agent skills", "Market data", "Python"]
+  },
+  {
+    "id": "latent-spaces/brag",
+    "name": "Brag",
+    "description": "An agent skill that turns a software project into a short launch video with motion, music, and sharing copy.",
+    "categories": ["creative-tools", "ai-agents"],
+    "tags": ["Agent skills", "Video generation", "Hyperframes"]
+  },
+  {
+    "id": "public-apis/public-apis",
+    "name": "Public APIs",
+    "description": "A community-maintained directory of public APIs for development, finance, science, weather, and more.",
+    "categories": ["developer-tools"],
+    "tags": ["APIs", "Developer resources", "Open source"]
+  },
+  {
+    "id": "Upendhar10/DSA-Javascript",
+    "name": "DSA JavaScript",
+    "description": "Practice data structures and algorithms in JavaScript, strengthen programming fundamentals, and prepare for interviews.",
+    "categories": ["learning"],
+    "tags": ["JavaScript", "Algorithms", "Interview prep"]
+  },
+  {
+    "id": "Upendhar10/LogicBuilding101",
+    "name": "LogicBuilding101",
+    "description": "Build problem-solving skills with coding exercises covering patterns, arrays, strings, objects, and recursion.",
+    "categories": ["learning"],
+    "tags": ["JavaScript", "Coding practice", "Problem solving"]
+  },
+  {
+    "id": "Tayyab-Raza/marketpilot-core",
+    "name": "MarketPilot Core",
+    "description": "A project for exploring financial market data, analysis workflows, and trading tools. See its README for current capabilities.",
+    "categories": ["trading-finance"],
+    "tags": ["Market data", "Market analysis", "Trading"]
+  },
+  {
+    "id": "ethanplusai/jarvis",
+    "name": "JARVIS",
+    "description": "An AI voice assistant for brainstorming, managing Claude Code sessions, and monitoring builds through spoken interactions.",
+    "categories": ["ai-agents", "developer-tools"],
+    "tags": ["Voice assistant", "Claude Code", "Developer productivity"]
+  },
+  {
+    "id": "ai-job-search-dev/ai-job-search",
+    "name": "AI Job Search",
+    "description": "A local Claude Code framework to evaluate job postings, tailor CVs, write cover letters, and prepare for interviews.",
+    "categories": ["ai-agents"],
+    "tags": ["Job search", "Claude Code", "Interview prep"]
+  },
+  {
+    "id": "Moh4696/open-3d-skills",
+    "name": "Open 3D Skills",
+    "description": "Agent skills for Three.js scenes, scroll films, transparent video, interactive 3D explainers, and browser checks.",
+    "categories": ["creative-tools", "developer-tools", "ai-agents"],
+    "tags": ["Three.js", "3D web", "Agent skills"]
+  },
+  {
+    "id": "NousResearch/hermes-agent",
+    "name": "Hermes Agent",
+    "description": "A self-improving AI agent that learns across sessions, develops skills, delegates work, and automates scheduled tasks.",
+    "categories": ["ai-agents"],
+    "tags": ["AI agents", "Automation", "Python"]
+  },
+  {
+    "id": "heydamir/unslop",
+    "name": "Unslop",
+    "description": "An agent skill that refines generic AI-generated interfaces through better layout, typography, spacing, and visual direction.",
+    "categories": ["creative-tools", "developer-tools", "ai-agents"],
+    "tags": ["UI design", "Frontend", "Agent skills"]
+  },
+  {
+    "id": "wquguru/cicada",
+    "name": "Cicada",
+    "description": "Live subtitles, interpreting, translation, and AI meeting notes for calls and streams on desktop and Android.",
+    "categories": ["communication", "ai-agents"],
+    "tags": ["Speech recognition", "Translation", "Meeting notes"]
+  },
+  {
+    "id": "Panniantong/Agent-Reach",
+    "name": "Agent-Reach",
+    "description": "A CLI that lets AI agents read and search the web and platforms including Reddit, YouTube, GitHub, and social networks.",
+    "categories": ["ai-agents", "developer-tools"],
+    "tags": ["AI agents", "Web search", "Python"]
+  },
+  {
+    "id": "Tencent/BrowserSkill",
+    "name": "BrowserSkill",
+    "description": "A CLI and browser extension that let shell-capable AI agents automate your real, logged-in browser.",
+    "categories": ["developer-tools", "ai-agents"],
+    "tags": ["Browser automation", "AI agents", "CLI"]
+  },
+  {
+    "id": "synvia-corp/Open-Higgsfield",
+    "name": "Open-Higgsfield",
+    "description": "A self-hostable AI image, video, and audio studio with model integrations, an AI agent, and CLI and MCP access.",
+    "categories": ["creative-tools", "ai-agents"],
+    "tags": ["Video generation", "Image generation", "Self-hosted"]
+  },
+  {
+    "id": "buildingopen/opengtm",
+    "name": "OpenGTM",
+    "description": "AI lead generation, ideal-customer scoring, outreach automation, and search visibility tools for go-to-market workflows.",
+    "categories": ["sales-marketing", "ai-agents"],
+    "tags": ["Sales automation", "Lead generation", "Marketing"]
+  }
+]

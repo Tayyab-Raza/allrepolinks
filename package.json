@@ -1,0 +1,15 @@
+{
+  "name": "my-dev-universe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A searchable, categorized collection of useful GitHub repositories.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "docs": "node scripts/build-readme.mjs",
+    "docs:check": "node scripts/build-readme.mjs --check",
+    "test": "node --test",
+    "check": "node scripts/build-readme.mjs --check && node --test"
+  }
+}
