@@ -17,7 +17,7 @@ GitHub READMEs do not run JavaScript, so interactive search lives in the compani
 <!-- catalog:start -->
 
 <p align="center">
-<img src="https://img.shields.io/badge/Repositories-17-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="17 repositories" />
+<img src="https://img.shields.io/badge/Repositories-18-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="18 repositories" />
 <img src="https://img.shields.io/badge/Focus-AI%20%26%20Development-06b6d4?style=for-the-badge" alt="AI and development" />
 <img src="https://img.shields.io/badge/Learn-Build%20%26%20Practice-22c55e?style=for-the-badge" alt="Learn build and practice" />
 </p>
@@ -32,7 +32,7 @@ Use the niche links below or your browser’s **Ctrl/Cmd + F** to find a name or
 | [Sales &amp; Marketing](#sales-marketing) | 2 | Lead generation, outreach, and go-to-market tools. |
 | [Trading &amp; Finance](#trading-finance) | 2 | Market analysis, financial data, and trading workflows. |
 | [Developer Tools](#developer-tools) | 6 | APIs, browser automation, and developer productivity. |
-| [Creative Tools](#creative-tools) | 4 | Video, image generation, 3D websites, and interface design. |
+| [Creative Tools](#creative-tools) | 5 | Video, image generation, 3D websites, and interface design. |
 | [Communication](#communication) | 1 | Live subtitles, translation, transcripts, and meeting notes. |
 | [Learning &amp; Practice](#learning) | 2 | Programming fundamentals, algorithms, and problem solving. |
 
@@ -94,6 +94,7 @@ Use the niche links below or your browser’s **Ctrl/Cmd + F** to find a name or
 | [**Open 3D Skills**](https://github.com/Moh4696/open-3d-skills)<br><sub>Moh4696/open-3d-skills</sub> | Agent skills for Three.js scenes, scroll films, transparent video, interactive 3D explainers, and browser checks. | Three.js · 3D web · Agent skills |
 | [**Open-Higgsfield**](https://github.com/synvia-corp/Open-Higgsfield)<br><sub>synvia-corp/Open-Higgsfield</sub> | A self-hostable AI image, video, and audio studio with model integrations, an AI agent, and CLI and MCP access. | Video generation · Image generation · Self-hosted |
 | [**Unslop**](https://github.com/heydamir/unslop)<br><sub>heydamir/unslop</sub> | An agent skill that refines generic AI-generated interfaces through better layout, typography, spacing, and visual direction. | UI design · Frontend · Agent skills |
+| [**WebGPU storm clouds**](https://github.com/anriku-ventures/webgpu-storm-clouds)<br><sub>anriku-ventures/webgpu-storm-clouds</sub> | Render clouds and lightning on a canvas, pause the scene and inspect the WGSL shaders behind it. | 3D web · WebGPU · WGSL |
 
 [Back to niches ↑](#browse-by-niche)
 
