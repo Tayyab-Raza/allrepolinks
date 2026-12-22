@@ -117,5 +117,12 @@
     "description": "AI lead generation, ideal-customer scoring, outreach automation, and search visibility tools for go-to-market workflows.",
     "categories": ["sales-marketing", "ai-agents"],
     "tags": ["Sales automation", "Lead generation", "Marketing"]
+  },
+  {
+    "id": "anriku-ventures/webgpu-storm-clouds",
+    "name": "WebGPU storm clouds",
+    "description": "Render clouds and lightning on a canvas, pause the scene and inspect the WGSL shaders behind it.",
+    "categories": ["creative-tools"],
+    "tags": ["3D web", "WebGPU", "WGSL"]
   }
 ]
