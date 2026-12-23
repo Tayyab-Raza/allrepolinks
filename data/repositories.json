@@ -124,5 +124,12 @@
     "description": "Render clouds and lightning on a canvas, pause the scene and inspect the WGSL shaders behind it.",
     "categories": ["creative-tools"],
     "tags": ["3D web", "WebGPU", "WGSL"]
+  },
+  {
+    "id": "healthvietnam/healthvietnam.com",
+    "name": "Health Vietnam",
+    "description": "Public clinical calculators, 52 health quizzes, Vietnam medical facility lookups, zero-auth MCP, and installable agent skills for educational reference.",
+    "categories": ["ai-agents", "developer-tools"],
+    "tags": ["AI agents", "Agent skills", "APIs"]
   }
 ]
