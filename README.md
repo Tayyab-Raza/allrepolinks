@@ -17,7 +17,7 @@ GitHub READMEs do not run JavaScript, so interactive search lives in the compani
 <!-- catalog:start -->
 
 <p align="center">
-<img src="https://img.shields.io/badge/Repositories-18-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="18 repositories" />
+<img src="https://img.shields.io/badge/Repositories-19-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="19 repositories" />
 <img src="https://img.shields.io/badge/Focus-AI%20%26%20Development-06b6d4?style=for-the-badge" alt="AI and development" />
 <img src="https://img.shields.io/badge/Learn-Build%20%26%20Practice-22c55e?style=for-the-badge" alt="Learn build and practice" />
 </p>
@@ -28,10 +28,10 @@ Use the niche links below or your browser’s **Ctrl/Cmd + F** to find a name or
 
 | Niche | Repos | What you’ll find |
 | --- | ---: | --- |
-| [AI &amp; Agents](#ai-agents) | 13 | AI assistants, agent skills, and autonomous workflows. |
+| [AI &amp; Agents](#ai-agents) | 14 | AI assistants, agent skills, and autonomous workflows. |
 | [Sales &amp; Marketing](#sales-marketing) | 2 | Lead generation, outreach, and go-to-market tools. |
 | [Trading &amp; Finance](#trading-finance) | 2 | Market analysis, financial data, and trading workflows. |
-| [Developer Tools](#developer-tools) | 6 | APIs, browser automation, and developer productivity. |
+| [Developer Tools](#developer-tools) | 7 | APIs, browser automation, and developer productivity. |
 | [Creative Tools](#creative-tools) | 5 | Video, image generation, 3D websites, and interface design. |
 | [Communication](#communication) | 1 | Live subtitles, translation, transcripts, and meeting notes. |
 | [Learning &amp; Practice](#learning) | 2 | Programming fundamentals, algorithms, and problem solving. |
@@ -46,6 +46,7 @@ Use the niche links below or your browser’s **Ctrl/Cmd + F** to find a name or
 | --- | --- | --- |
 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach)<br><sub>Panniantong/Agent-Reach</sub> | A CLI that lets AI agents read and search the web and platforms including Reddit, YouTube, GitHub, and social networks. | AI agents · Web search · Python |
 | [**AI Job Search**](https://github.com/ai-job-search-dev/ai-job-search)<br><sub>ai-job-search-dev/ai-job-search</sub> | A local Claude Code framework to evaluate job postings, tailor CVs, write cover letters, and prepare for interviews. | Job search · Claude Code · Interview prep |
+| [**Health Vietnam**](https://github.com/healthvietnam/healthvietnam.com)<br><sub>healthvietnam/healthvietnam.com</sub> | Public clinical calculators, 52 health quizzes, Vietnam medical facility lookups, zero-auth MCP, and installable agent skills for educational reference. | AI agents · Agent skills · APIs |
 | [**Hermes Agent**](https://github.com/NousResearch/hermes-agent)<br><sub>NousResearch/hermes-agent</sub> | A self-improving AI agent that learns across sessions, develops skills, delegates work, and automates scheduled tasks. | AI agents · Automation · Python |
 | [**JARVIS**](https://github.com/ethanplusai/jarvis)<br><sub>ethanplusai/jarvis</sub> | An AI voice assistant for brainstorming, managing Claude Code sessions, and monitoring builds through spoken interactions. | Voice assistant · Claude Code · Developer productivity |
 
