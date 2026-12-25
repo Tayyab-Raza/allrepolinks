@@ -131,5 +131,18 @@
     "description": "Public clinical calculators, 52 health quizzes, Vietnam medical facility lookups, zero-auth MCP, and installable agent skills for educational reference.",
     "categories": ["ai-agents", "developer-tools"],
     "tags": ["AI agents", "Agent skills", "APIs"]
+  },
+  {
+    "id": "tekliner/improvado-mcp",
+    "name": "Improvado MCP",
+    "description": "Setup files and docs for a hosted OAuth MCP server that lets AI assistants query connected advertising and marketing data.",
+    "categories": [
+      "ai-agents"
+    ],
+    "tags": [
+      "MCP",
+      "Analytics",
+      "OAuth"
+    ]
   }
 ]
