@@ -17,7 +17,7 @@ GitHub READMEs do not run JavaScript, so interactive search lives in the compani
 <!-- catalog:start -->
 
 <p align="center">
-<img src="https://img.shields.io/badge/Repositories-19-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="19 repositories" />
+<img src="https://img.shields.io/badge/Repositories-20-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="20 repositories" />
 <img src="https://img.shields.io/badge/Focus-AI%20%26%20Development-06b6d4?style=for-the-badge" alt="AI and development" />
 <img src="https://img.shields.io/badge/Learn-Build%20%26%20Practice-22c55e?style=for-the-badge" alt="Learn build and practice" />
 </p>
@@ -28,7 +28,7 @@ Use the niche links below or your browser’s **Ctrl/Cmd + F** to find a name or
 
 | Niche | Repos | What you’ll find |
 | --- | ---: | --- |
-| [AI &amp; Agents](#ai-agents) | 14 | AI assistants, agent skills, and autonomous workflows. |
+| [AI &amp; Agents](#ai-agents) | 15 | AI assistants, agent skills, and autonomous workflows. |
 | [Sales &amp; Marketing](#sales-marketing) | 2 | Lead generation, outreach, and go-to-market tools. |
 | [Trading &amp; Finance](#trading-finance) | 2 | Market analysis, financial data, and trading workflows. |
 | [Developer Tools](#developer-tools) | 7 | APIs, browser automation, and developer productivity. |
@@ -48,6 +48,7 @@ Use the niche links below or your browser’s **Ctrl/Cmd + F** to find a name or
 | [**AI Job Search**](https://github.com/ai-job-search-dev/ai-job-search)<br><sub>ai-job-search-dev/ai-job-search</sub> | A local Claude Code framework to evaluate job postings, tailor CVs, write cover letters, and prepare for interviews. | Job search · Claude Code · Interview prep |
 | [**Health Vietnam**](https://github.com/healthvietnam/healthvietnam.com)<br><sub>healthvietnam/healthvietnam.com</sub> | Public clinical calculators, 52 health quizzes, Vietnam medical facility lookups, zero-auth MCP, and installable agent skills for educational reference. | AI agents · Agent skills · APIs |
 | [**Hermes Agent**](https://github.com/NousResearch/hermes-agent)<br><sub>NousResearch/hermes-agent</sub> | A self-improving AI agent that learns across sessions, develops skills, delegates work, and automates scheduled tasks. | AI agents · Automation · Python |
+| [**Improvado MCP**](https://github.com/tekliner/improvado-mcp)<br><sub>tekliner/improvado-mcp</sub> | Setup files and docs for a hosted OAuth MCP server that lets AI assistants query connected advertising and marketing data. | MCP · Analytics · OAuth |
 | [**JARVIS**](https://github.com/ethanplusai/jarvis)<br><sub>ethanplusai/jarvis</sub> | An AI voice assistant for brainstorming, managing Claude Code sessions, and monitoring builds through spoken interactions. | Voice assistant · Claude Code · Developer productivity |
 
 [Back to niches ↑](#browse-by-niche)
